@@ -1,4 +1,4 @@
-module github.com/gladinov/valuefromctx
+module github.com/gladinov/valuefromcontext
 
 go 1.24.11
 
